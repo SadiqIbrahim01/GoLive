@@ -1,0 +1,46 @@
+# Backend (Java/Spring Boot)
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/.idea/
+backend/*.iml
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Media Server (Node.js)
+media-server/node_modules/
+media-server/media/
+media-server/npm-debug.log*
+media-server/yarn-debug.log*
+media-server/yarn-error.log*
+
+# Environment files
+*.env
+*.env.local
+*.env.production
+application-local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# Sensitive data
+**/application.properties
+!backend/src/main/resources/application.properties.example

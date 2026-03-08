@@ -1,0 +1,118 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+
+# ═══════════════════════════════════════════════════════
+# GOLIVE BACKEND - .gitignore
+# ═══════════════════════════════════════════════════════
+
+# ─── Sensitive Data ───────────────────────────────────
+# DO NOT COMMIT - Contains API keys and secrets
+application-prod.properties
+application-secrets.properties
+.env
+*.key
+*.pem
+
+# ─── IDE Files ────────────────────────────────────────
+# IntelliJ IDEA
+.idea/
+out/
+
+# VS Code
+*.code-workspace
+
+# Eclipse
+.settings/
+bin/
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+
+# ─── Build Files ──────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# ─── Logs ─────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ─── OS Files ─────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ─── Temporary Files ──────────────────────────────────
+*.tmp
+*.temp
+*.swp
+*.swo
+.cache/
+
+# ─── Database ─────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── Docker ───────────────────────────────────────────
+.dockerignore
+
+# ─── Node (if frontend in same repo) ─────────────────
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+echo "src/main/resources/application.properties" >> .gitignore
